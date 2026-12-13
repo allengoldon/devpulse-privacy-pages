@@ -1,0 +1,13 @@
+# DevPulse Labs — Extension Privacy Policies
+
+> 100% local-first Chrome MV3 browser extensions collecting, transmitting, or sharing zero user data (connect-src 'none').
+
+## Published Privacy Policies
+- [Extension Privacy Hub](https://allengoldon.github.io/devpulse-privacy-pages/): Overview of DevPulse Labs zero-telemetry extension policies.
+- [Local CSV & Invoice Instant Auditor Privacy Policy](https://allengoldon.github.io/devpulse-privacy-pages/local-csv-invoice-auditor.html): Zero data collection disclosure for Chrome Web Store item oihceabclgljfcekfmjddbachfbaefff.
+- [Web Table & Docs Clipper Privacy Policy](https://allengoldon.github.io/devpulse-privacy-pages/web-table-docs-clipper.html): Active-tab-only, zero tracking disclosure for Chrome Web Store item iabcpmmggiiejbmjjgjikamngcgpbdko.
+
+## Live Chrome Web Store Extensions & Portal
+- [Local CSV & Invoice Instant Auditor (Chrome Web Store)](https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff)
+- [Web Table & Docs Clipper (Chrome Web Store)](https://chromewebstore.google.com/detail/iabcpmmggiiejbmjjgjikamngcgpbdko)
+- [DevPulse Tools Portal](https://allengoldon.github.io/devpulse-tools/): Full catalog of 24 MCPs, 18 Apify Actors, 13 Gumroad kits & 16 free web suites.
