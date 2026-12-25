@@ -3,30 +3,242 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policies — DevPulse Labs Chrome Extensions</title>
+  <title>DevPulse Labs — Privacy Portal, Offline Pro Support &amp; Changelogs</title>
+  <meta name="description" content="Official privacy policies, connect-src 'none' zero-upload verification, offline Pro license activation FAQ, and release changelogs for DevPulse Labs Chrome &amp; VS Code extensions." />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 56px auto; padding: 0 20px; line-height: 1.65; color: #0f172a; }
-    h1 { font-size: 28px; margin-bottom: 10px; }
-    p { color: #475569; }
-    ul { list-style: none; padding: 0; margin-top: 24px; }
-    li { border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px 20px; margin-bottom: 14px; }
-    a { color: #2563eb; font-weight: 700; text-decoration: none; font-size: 17px; }
-    a:hover { text-decoration: underline; }
-    .tag { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 700; color: #065f46; background: #ecfdf5; border: 1px solid #10b981; border-radius: 999px; padding: 2px 10px; }
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --navy:#0f172a; --blue:#2563eb; --emerald:#059669; --emerald-bg:#ecfdf5; --emerald-bd:#a7f3d0; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .hero { background:var(--navy); color:#f8fafc; padding:36px 20px 32px; border-bottom:4px solid var(--emerald); }
+    .wrap { max-width:980px; margin:0 auto; padding:0 20px; }
+    .pill { display:inline-block; font-size:12px; font-weight:700; color:#6ee7b7; background:rgba(16,185,129,.14); border:1px solid rgba(52,211,153,.4); border-radius:999px; padding:4px 12px; letter-spacing:.02em; }
+    .hero h1 { margin:12px 0 8px; font-size:30px; line-height:1.25; }
+    .hero p { margin:0; color:#cbd5e1; max-width:740px; font-size:15px; }
+    .nav { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+    .nav a { color:#e2e8f0; text-decoration:none; font-size:13px; font-weight:600; padding:6px 12px; border-radius:8px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); }
+    .nav a:hover { background:rgba(255,255,255,.16); }
+    main { padding:28px 0 56px; }
+    h2 { font-size:21px; margin:30px 0 12px; }
+    .trust-box { background:var(--emerald-bg); border:1px solid var(--emerald-bd); color:#065f46; border-radius:12px; padding:16px 20px; font-size:14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(285px,1fr)); gap:16px; margin-top:14px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+    .card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+    .card h3 { margin:0; font-size:16px; line-height:1.35; }
+    .ver { font-size:11px; font-weight:800; color:#1d4ed8; background:#eff6ff; border:1px solid #bfdbfe; border-radius:999px; padding:2px 8px; white-space:nowrap; }
+    .card p { margin:0; font-size:13.5px; color:var(--muted); }
+    .meta-tags { display:flex; gap:6px; flex-wrap:wrap; }
+    .tag { font-size:11px; font-weight:700; color:#065f46; background:var(--emerald-bg); border:1px solid var(--emerald-bd); border-radius:999px; padding:2px 8px; }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:auto; padding-top:6px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:7px 12px; border-radius:8px; font-size:12.5px; font-weight:700; text-decoration:none; border:1px solid transparent; }
+    .btn-primary { background:var(--emerald); color:#ffffff; }
+    .btn-primary:hover { background:#047857; }
+    .btn-outline { background:#ffffff; color:var(--ink); border-color:#cbd5e1; }
+    .btn-outline:hover { background:#f1f5f9; }
+    .sandbox-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+    .faq-item { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:10px; }
+    .faq-item summary { font-weight:700; cursor:pointer; font-size:14.5px; }
+    .faq-item p, .faq-item ul { margin:8px 0 0; font-size:13.5px; color:var(--muted); }
+    code { background:#f1f5f9; padding:2px 5px; border-radius:4px; font-size:12.5px; color:#0f172a; }
+    .bundle-bar { margin-top:24px; background:var(--navy); color:#f8fafc; border-radius:14px; padding:20px 22px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .bundle-bar p { margin:4px 0 0; color:#cbd5e1; font-size:13.5px; }
+    footer { border-top:1px solid var(--line); padding:20px 0 36px; font-size:13px; color:var(--muted); }
+    footer a { color:var(--blue); text-decoration:none; font-weight:600; }
   </style>
 </head>
 <body>
-  <h1>DevPulse Labs — Extension Privacy Policies</h1>
-  <p>All extensions listed below are 100% local-first browser utilities. They collect, transmit, sell, or share zero user data.</p>
-  <ul>
-    <li>
-      <a href="./local-csv-invoice-auditor.html">Local CSV &amp; Invoice Instant Auditor — Privacy Policy</a><br />
-      <span class="tag">100% Local · Zero Upload</span>
-    </li>
-    <li>
-      <a href="./web-table-docs-clipper.html">Web Table &amp; Docs Clipper — Privacy Policy</a><br />
-      <span class="tag">100% Local · connect-src 'none'</span>
-    </li>
-  </ul>
+  <header class="hero">
+    <div class="wrap">
+      <span class="pill">100% LOCAL-FIRST · CSP connect-src 'none' · ZERO TELEMETRY</span>
+      <h1>DevPulse Labs — Privacy, Support &amp; Offline Pro Hub</h1>
+      <p>Official privacy disclosures, version changelogs, zero-upload browser sandboxes, and 100% offline Pro license activation support for all DevPulse Labs Chrome &amp; VS Code / Cursor / Windsurf extensions.</p>
+      <nav class="nav">
+        <a href="#products">Products &amp; Policies (5)</a>
+        <a href="#sandboxes">Try Free Browser Sandboxes</a>
+        <a href="#offline-faq">Offline License &amp; Key Recovery FAQ</a>
+        <a href="#changelog">Latest Releases</a>
+        <a href="https://allengoldon.github.io/devpulse-tools/" target="_blank" rel="noopener noreferrer">Official Tools Portal →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="trust-box">
+      <strong>Architectural Privacy Guarantee:</strong> Every Chrome MV3 extension below enforces Content Security Policy <code>connect-src 'none'</code> with zero external analytics, zero tracking cookies, zero remote scripts, and zero server uploads. All Pro licenses use deterministic FNV-1a checksum validation directly inside your browser or IDE — safe for corporate VPNs, staging environments, and air-gapped networks.
+    </div>
+
+    <section id="products">
+      <h2>Extensions, Privacy Policies &amp; Official Pro Portals</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-head">
+            <h3>1. Local CSV &amp; Invoice Instant Auditor</h3>
+            <span class="ver">v1.1.1</span>
+          </div>
+          <p>7 deterministic invoice/CSV checks, 2-file Bank-vs-Invoice reconciliation, Excel formula-injection guard, and printable White-Label PDF reports. Only <code>storage</code> permission.</p>
+          <div class="meta-tags">
+            <span class="tag">Zero Host Perms</span>
+            <span class="tag">connect-src 'none'</span>
+            <span class="tag">LCAI-PRO</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="./local-csv-invoice-auditor.html">Privacy &amp; Support</a>
+            <a class="btn btn-primary" href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="noopener noreferrer">Pro ($29 / $79) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>2. Web Table &amp; Docs Clipper</h3>
+            <span class="ver">v0.2.1</span>
+          </div>
+          <p>Extract HTML tables &amp; articles into GFM Markdown, JSON, Excel-safe UTF-8 BOM CSV, SQL, TypeScript &amp; Draft 2020-12 JSON Schema. Native EN / JA / DE UI.</p>
+          <div class="meta-tags">
+            <span class="tag">EN / JA / DE</span>
+            <span class="tag">connect-src 'none'</span>
+            <span class="tag">WTDC-PRO</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="./web-table-docs-clipper.html">Privacy &amp; Support</a>
+            <a class="btn btn-primary" href="https://havsoul.gumroad.com/l/web-table-docs-clipper-pro" target="_blank" rel="noopener noreferrer">Pro ($19 / $49) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>3. AI Search (llms.txt) &amp; Schema.org Auditor</h3>
+            <span class="ver">v0.2.0</span>
+          </div>
+          <p>Live JSON-LD <code>@graph</code> auditor, canonical/<code>noindex</code> guard, <code>llms.txt</code> generator, JSON-LD fix code builder, and White-Label HTML/PDF client deliverables. Native EN / JA / DE.</p>
+          <div class="meta-tags">
+            <span class="tag">EN / JA / DE</span>
+            <span class="tag">connect-src 'none'</span>
+            <span class="tag">AGSI-PRO</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="./ai-geo-schema-inspector.html">Privacy &amp; Support</a>
+            <a class="btn btn-primary" href="https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro" target="_blank" rel="noopener noreferrer">Pro ($19 / $49) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>4. OpenAPI &amp; Payload Breaking-Change Diff</h3>
+            <span class="ver">v0.2.0</span>
+          </div>
+          <p>Local OpenAPI 3.x / Swagger 2.0 breaking-change diff (with <code>$ref</code>/<code>allOf</code>), Webhook JSONPath diff, 2-pane Workspace, and White-Label briefings. Bundled with VS Code Guardian Pro.</p>
+          <div class="meta-tags">
+            <span class="tag">EN / JA / DE</span>
+            <span class="tag">connect-src 'none'</span>
+            <span class="tag">APID-PRO</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="./openapi-payload-diff-inspector.html">Privacy &amp; Support</a>
+            <a class="btn btn-primary" href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="noopener noreferrer">Pro ($29 / $59) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>5. VS Code / Cursor / Windsurf Guardian</h3>
+            <span class="ver">v0.2.1</span>
+          </div>
+          <p>Zero-dependency IDE extension with native 3-step Getting Started Walkthrough, 1-click <code>.vscode/mcp.json</code> (23 Apify + 11 <code>uvx</code> MCPs), Dockerfile audit, CSP A+–F grader &amp; SARIF 2.1.0.</p>
+          <div class="meta-tags">
+            <span class="tag">0 node_modules</span>
+            <span class="tag">SARIF 2.1.0</span>
+            <span class="tag">DEVP-PRO</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn-outline" href="./vscode-guardian.html">Privacy &amp; Support</a>
+            <a class="btn btn-primary" href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="noopener noreferrer">Pro ($29 / $59) →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sandboxes">
+      <h2>Try Free Zero-Upload Browser Sandboxes &amp; White-Label Previews</h2>
+      <div class="sandbox-grid">
+        <div class="card">
+          <h3>Local CSV &amp; Invoice Auditor Sandbox</h3>
+          <p>Test duplicate detection, formula-injection auditing, and 2-file Bank-vs-Invoice reconciliation straight in your browser — locked with <code>connect-src 'none'</code>.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">Open Free CSV Sandbox →</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>DevSecOps Dockerfile &amp; CISA KEV Sandbox</h3>
+          <p>Scan Dockerfiles locally against 6 supply-chain rules and download real OASIS SARIF 2.1.0 output with zero uploads.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Open Free DevSecOps Sandbox →</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Live Printable White-Label Dossiers</h3>
+          <p>Inspect real Pro HTML/PDF client deliverables before buying (press <code>Cmd/Ctrl+P</code> to preview PDF output):</p>
+          <div class="actions">
+            <a class="btn btn-outline" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">DevSecOps PDF</a>
+            <a class="btn btn-outline" href="https://allengoldon.github.io/previews/ai-geo-agency-audit-report.html" target="_blank" rel="noopener noreferrer">AI GEO PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offline-faq">
+      <h2>Offline Pro License Activation &amp; Key Recovery FAQ</h2>
+      <details class="faq-item" open>
+        <summary>How do I activate my Gumroad Pro License Key completely offline?</summary>
+        <p>Every DevPulse Pro license key is verified mathematically on your own machine via an offline FNV-1a checksum — zero license-server calls, works behind corporate VPNs and in air-gapped networks:</p>
+        <ul>
+          <li><strong>Local CSV Auditor</strong>: Click the <code>FREE</code> badge or <em>Activate offline</em> → paste <code>LCAI-PRO-XXXX-XXXX-XXXX</code>.</li>
+          <li><strong>Web Table &amp; Docs Clipper</strong>: Click the header <code>FREE</code> pill → paste <code>WTDC-PRO-XXXX-XXXX-CCCC</code> → click Activate.</li>
+          <li><strong>AI Search &amp; Schema Auditor</strong>: Click the header <code>FREE</code> pill (works even on blank/new tabs) → paste <code>AGSI-PRO-XXXX-XXXX-CCCC</code>.</li>
+          <li><strong>OpenAPI &amp; Payload Diff</strong>: Click the header <code>FREE</code> pill in the popup or workspace → paste <code>APID-PRO-XXXX-XXXX-CCCC</code>.</li>
+          <li><strong>VS Code / Cursor / Windsurf Guardian</strong>: Run Command Palette → <code>DevPulse: Activate / Verify Gumroad Pro License</code> → paste <code>DEVP-PRO-XXXX-XXXX-CCCC</code>.</li>
+        </ul>
+      </details>
+      <details class="faq-item">
+        <summary>I lost my license key or switched laptops — how do I recover it?</summary>
+        <p>Because DevPulse Labs collects zero personal data and runs no license database, your key is stored securely in your Gumroad receipt email and your <a href="https://app.gumroad.com/library" target="_blank" rel="noopener noreferrer">Gumroad Library</a>. Simply re-open your receipt email or Gumroad Library to copy your key and paste it into Chrome or VS Code on your new machine (no seat deactivation server needed).</p>
+      </details>
+      <details class="faq-item">
+        <summary>Why does my key say "Invalid format or checksum"?</summary>
+        <p>Double-check that (1) you copied the full key including its prefix (e.g., <code>WTDC-PRO-</code> vs <code>AGSI-PRO-</code>) for the matching product, and (2) no extra line break or non-key text was pasted. Leading/trailing spaces and lowercase letters are normalized automatically.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are Pro licenses one-time purchases or recurring subscriptions?</summary>
+        <p>All DevPulse Labs Pro licenses are <strong>one-time lifetime purchases ($0/month recurring)</strong> handled by Gumroad as Merchant of Record (automatic VAT/GST invoicing for EU, UK, JP &amp; US teams).</p>
+      </details>
+    </section>
+
+    <section id="changelog">
+      <h2>Latest Releases (December 2026)</h2>
+      <div class="card">
+        <ul style="margin:0; padding-left:20px; font-size:13.5px; color:var(--muted);">
+          <li><strong>Local CSV &amp; Invoice Instant Auditor v1.1.1</strong> — Upgraded 2-file Bank-vs-Invoice reconciliation discrepancy flow, popup Pro value card, and direct offline activation routing (0 new permissions).</li>
+          <li><strong>Web Table &amp; Docs Clipper v0.2.1</strong> — Added always-accessible header <code>FREE/PRO</code> pill, multi-table 1-click bundle guidance, SQL/TypeScript/Draft 2020-12 JSON Schema exports, and 11 new EN/JA/DE localized prompts.</li>
+          <li><strong>AI Search (llms.txt) &amp; Schema.org Auditor v0.2.0</strong> — Added local JSON-LD <code>@graph</code> + <code>&lt;head&gt;</code> fix code generator (XSS-safe), header <code>FREE/PRO</code> pill, empty-state offline activation, and feature-specific EN/JA/DE guidance.</li>
+          <li><strong>OpenAPI &amp; Payload Breaking-Change Diff v0.2.0</strong> — Fixed disabled-button dead-ends across Popup and 2-Pane Workspace, added inline Workspace offline Pro bar, clickable header <code>FREE/PRO</code> pills, and VS Code Guardian v0.2.1 companion bridge.</li>
+          <li><strong>VS Code / Cursor / Windsurf Guardian v0.2.1</strong> — Added native 3-step Getting Started Walkthrough (<code>contributes.walkthroughs</code>), automated Open VSX &amp; VS Marketplace preflight validator, and offline Dockerfile supply-chain + SARIF 2.1.0 audit.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="bundle-bar">
+      <div>
+        <strong style="font-size:16px;">Want Every DevPulse Engineering &amp; Compliance Kit in One Purchase?</strong>
+        <p>DevPulse All-Access Bundle ($99 Solo / $149 Agency Unlimited) — Save 60%+ with lifetime updates and $0/mo recurring fees.</p>
+      </div>
+      <a class="btn btn-primary" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">View All-Access Bundle →</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      DevPulse Labs · Zero-Upload Local-First Developer &amp; Finance Utilities ·
+      <a href="https://allengoldon.github.io/devpulse-tools/" target="_blank" rel="noopener noreferrer">Official Hub</a> ·
+      <a href="https://github.com/allengoldon/devpulse-mcp-openapi-vscode-extension/issues" target="_blank" rel="noopener noreferrer">GitHub Support</a>
+    </div>
+  </footer>
 </body>
 </html>

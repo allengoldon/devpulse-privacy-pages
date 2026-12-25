@@ -1,13 +1,21 @@
-# DevPulse Labs — Extension Privacy Policies
+# DevPulse Labs — Privacy, Support & Offline Pro Hub
 
-> 100% local-first Chrome MV3 browser extensions collecting, transmitting, or sharing zero user data (connect-src 'none').
+> 100% local-first Chrome MV3 & VS Code / Cursor / Windsurf extensions collecting, transmitting, or sharing zero user data (CSP `connect-src 'none'`, 0 `node_modules`).
 
-## Published Privacy Policies
-- [Extension Privacy Hub](https://allengoldon.github.io/devpulse-privacy-pages/): Overview of DevPulse Labs zero-telemetry extension policies.
-- [Local CSV & Invoice Instant Auditor Privacy Policy](https://allengoldon.github.io/devpulse-privacy-pages/local-csv-invoice-auditor.html): Zero data collection disclosure for Chrome Web Store item oihceabclgljfcekfmjddbachfbaefff.
-- [Web Table & Docs Clipper Privacy Policy](https://allengoldon.github.io/devpulse-privacy-pages/web-table-docs-clipper.html): Active-tab-only, zero tracking disclosure for Chrome Web Store item iabcpmmggiiejbmjjgjikamngcgpbdko.
+## Published Privacy Policies & Support Pages
+- [DevPulse Privacy, Support & Offline Pro Hub](https://allengoldon.github.io/devpulse-privacy-pages/): Overview, Offline Pro License FAQ, Free Browser Sandboxes, and release changelogs.
+- [Local CSV & Invoice Instant Auditor v1.1.1](https://allengoldon.github.io/devpulse-privacy-pages/local-csv-invoice-auditor.html): Zero-upload disclosure & Bank-vs-Invoice Pro support for Chrome Web Store item `oihceabclgljfcekfmjddbachfbaefff`.
+- [Web Table & Docs Clipper v0.2.1](https://allengoldon.github.io/devpulse-privacy-pages/web-table-docs-clipper.html): Active-tab-only, zero-tracking disclosure & SQL/TS/Schema Pro support for Chrome Web Store item `iabcpmmggiiejbmjjgjikamngcgpbdko`.
+- [AI Search (llms.txt) & Schema.org Auditor v0.2.0](https://allengoldon.github.io/devpulse-privacy-pages/ai-geo-schema-inspector.html): Zero-upload disclosure & JSON-LD fix / White-Label Pro support.
+- [OpenAPI & Payload Breaking-Change Diff Inspector v0.2.0](https://allengoldon.github.io/devpulse-privacy-pages/openapi-payload-diff-inspector.html): Zero-upload API diff disclosure & bundled DevPulse OpenAPI Guardian Pro support.
+- [DevPulse VS Code / Cursor / Windsurf Guardian v0.2.1](https://allengoldon.github.io/devpulse-privacy-pages/vscode-guardian.html): Zero-telemetry, zero-dependency IDE Guardian privacy & SARIF 2.1.0 Pro support.
 
-## Live Chrome Web Store Extensions & Portal
-- [Local CSV & Invoice Instant Auditor (Chrome Web Store)](https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff)
-- [Web Table & Docs Clipper (Chrome Web Store)](https://chromewebstore.google.com/detail/iabcpmmggiiejbmjjgjikamngcgpbdko)
-- [DevPulse Tools Portal](https://allengoldon.github.io/devpulse-tools/): Full catalog of 24 MCPs, 18 Apify Actors, 13 Gumroad kits & 16 free web suites.
+## Live Extensions, Free Sandboxes & Official Gumroad Pro Checkout
+- [Local CSV & Invoice Instant Auditor (Chrome Web Store)](https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff) · [Pro ($29 / $79)](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro)
+- [Web Table & Docs Clipper (Chrome Web Store)](https://chromewebstore.google.com/detail/iabcpmmggiiejbmjjgjikamngcgpbdko) · [Pro ($19 / $49)](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro)
+- [AI Search & Schema.org Auditor Pro ($19 / $49)](https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro)
+- [DevPulse OpenAPI & VS Code Guardian Pro ($29 / $59)](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro)
+- [DevPulse All-Access Bundle ($99 / $149)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
+- [Free Zero-Upload CSV & Invoice Browser Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html)
+- [Free Zero-Upload DevSecOps Dockerfile & CISA KEV Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html)
+- [DevPulse Tools Portal](https://allengoldon.github.io/devpulse-tools/): Full catalog of 23 live Apify Cloud MCPs, Gumroad kits & free local web suites.
