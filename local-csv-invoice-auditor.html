@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy &amp; Support — Local CSV &amp; Invoice Instant Auditor (v1.1.1)</title>
+  <title>Privacy Policy &amp; Support — Local CSV &amp; Invoice Instant Auditor (v1.2.0)</title>
   <style>
     body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; max-width:800px; margin:0 auto; padding:32px 20px 56px; line-height:1.65; color:#0f172a; background:#f8fafc; }
     .top-nav { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:20px; font-size:13px; }
@@ -29,17 +29,17 @@
   </div>
   <div class="sheet">
     <h1>Privacy Policy &amp; Support</h1>
-    <div class="meta">Local CSV &amp; Invoice Instant Auditor · Current Version: <strong>v1.1.1</strong> · Updated: December 25, 2026</div>
+    <div class="meta">Local CSV &amp; Invoice Instant Auditor · Current Version: <strong>v1.2.0</strong> · Updated: January 2, 2027</div>
 
     <div class="box">
-      <strong>Zero-Upload Summary:</strong> This Chrome MV3 extension enforces <code>connect-src 'none'</code> and processes every CSV, TSV, bank statement, and invoice file 100% locally in browser memory. It collects, transmits, sells, or shares <strong>zero</strong> user data.
+      <strong>Zero-Upload Summary:</strong> This browser MV3 extension (Chrome, Microsoft Edge &amp; Firefox) enforces <code>connect-src 'none'</code> and processes every CSV, TSV, bank statement, and invoice file 100% locally in browser memory. It collects, transmits, sells, or shares <strong>zero</strong> user data.
     </div>
 
     <h2>1. Data Collection</h2>
     <p>Local CSV &amp; Invoice Instant Auditor does <strong>not</strong> collect personal information, financial records, uploaded files, browsing history, IP addresses, cookies, or usage telemetry. It requests zero <code>host_permissions</code>, loads zero remote scripts, and makes zero outbound network requests.</p>
 
     <h2>2. Local Browser Storage</h2>
-    <p>The extension requests only the single minimal <code>storage</code> permission (<code>chrome.storage.local</code>) strictly to store your optional offline-verified Pro license key (<code>LCAI-PRO-XXXX-XXXX-XXXX</code>) and optional custom PDF report header title locally on your own device. This data never leaves Chrome and can be removed anytime inside the extension.</p>
+    <p>The extension requests only the single minimal <code>storage</code> permission (<code>chrome.storage.local</code>) strictly to store your optional offline-verified Pro license key (<code>LCAI-PRO-XXXX-XXXX-XXXX</code>) and optional custom PDF report header title locally on your own device. This data never leaves your browser and can be removed anytime inside the extension.</p>
 
     <h2>3. File Access &amp; Bank Reconciliation</h2>
     <p>Files you drop or pick (including dual-file Bank Statement vs. Invoice reconciliation inputs) are parsed strictly in transient browser RAM using the standard HTML5 <code>FileReader</code> API and discarded when you close the tab. No file contents are persisted or transmitted.</p>
@@ -47,10 +47,10 @@
     <h2>4. Offline Pro License Activation &amp; Merchant of Record</h2>
     <p>If you purchase an optional one-time Pro license (<code>$29</code> Lifetime / <code>$79</code> 5-Seat Team) on <a href="https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro" target="_blank" rel="noopener noreferrer">Gumroad</a>, checkout and VAT/GST invoicing are handled by Gumroad under its privacy policy. Key verification inside the extension runs 100% offline with zero network callbacks — ideal for accounting firms and air-gapped laptops. Lost keys can always be copied again from your Gumroad receipt email or Gumroad Library.</p>
 
-    <h2>5. What's New in v1.1.1</h2>
+    <h2>5. What's New in v1.2.0</h2>
     <ul>
-      <li>Direct Bank-vs-Invoice reconciliation Pro upgrade guidance when exceeding the 3-discrepancy free preview.</li>
-      <li>Upgraded popup Pro value card with 1-click offline license activation routing (<code>?license=1</code>).</li>
+      <li>1-click <strong>Try 2-File Bank vs Invoice Demo</strong> right inside the popup (shows 3 of 10 sample discrepancies free with instant Pro reconciliation guidance).</li>
+      <li>Clickable header Free/Pro status pill, Enter-key offline license activation, and Chrome / Microsoft Edge / Firefox MV3 compatibility.</li>
       <li>Zero added permissions — still <code>["storage"]</code> only under strict <code>connect-src 'none'</code>.</li>
     </ul>
 

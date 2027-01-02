@@ -1,14 +1,14 @@
 # DevPulse Labs — Privacy, Support & Offline Pro Hub
 
-> 100% local-first Chrome MV3 & VS Code / Cursor / Windsurf extensions collecting, transmitting, or sharing zero user data (CSP `connect-src 'none'`, 0 `node_modules`).
+> 100% local-first Chrome, Microsoft Edge, Firefox MV3 & VS Code / Cursor / Windsurf extensions collecting, transmitting, or sharing zero user data (CSP `connect-src 'none'`, 0 `node_modules`).
 
 ## Published Privacy Policies & Support Pages
 - [DevPulse Privacy, Support & Offline Pro Hub](https://allengoldon.github.io/devpulse-privacy-pages/): Overview, Offline Pro License FAQ, Free Browser Sandboxes, and release changelogs.
-- [Local CSV & Invoice Instant Auditor v1.1.1](https://allengoldon.github.io/devpulse-privacy-pages/local-csv-invoice-auditor.html): Zero-upload disclosure & Bank-vs-Invoice Pro support for Chrome Web Store item `oihceabclgljfcekfmjddbachfbaefff`.
-- [Web Table & Docs Clipper v0.2.1](https://allengoldon.github.io/devpulse-privacy-pages/web-table-docs-clipper.html): Active-tab-only, zero-tracking disclosure & SQL/TS/Schema Pro support for Chrome Web Store item `iabcpmmggiiejbmjjgjikamngcgpbdko`.
-- [AI Search (llms.txt) & Schema.org Auditor v0.2.0](https://allengoldon.github.io/devpulse-privacy-pages/ai-geo-schema-inspector.html): Zero-upload disclosure & JSON-LD fix / White-Label Pro support.
-- [OpenAPI & Payload Breaking-Change Diff Inspector v0.2.0](https://allengoldon.github.io/devpulse-privacy-pages/openapi-payload-diff-inspector.html): Zero-upload API diff disclosure & bundled DevPulse OpenAPI Guardian Pro support.
-- [DevPulse VS Code / Cursor / Windsurf Guardian v0.2.1](https://allengoldon.github.io/devpulse-privacy-pages/vscode-guardian.html): Zero-telemetry, zero-dependency IDE Guardian privacy & SARIF 2.1.0 Pro support.
+- [Local CSV & Invoice Instant Auditor v1.2.0](https://allengoldon.github.io/devpulse-privacy-pages/local-csv-invoice-auditor.html): Zero-upload disclosure & Bank-vs-Invoice Pro support (Chrome / Edge / Firefox).
+- [Web Table & Docs Clipper v0.2.2](https://allengoldon.github.io/devpulse-privacy-pages/web-table-docs-clipper.html): Active-tab-only, zero-tracking disclosure & SQL/TS/Schema Pro support (Chrome / Edge / Firefox).
+- [AI Search (llms.txt) & Schema.org Auditor v0.2.0](https://allengoldon.github.io/devpulse-privacy-pages/ai-geo-schema-inspector.html): Zero-upload disclosure & JSON-LD fix / White-Label Pro support (Chrome / Edge / Firefox).
+- [OpenAPI & Payload Breaking-Change Diff Inspector v0.2.0](https://allengoldon.github.io/devpulse-privacy-pages/openapi-payload-diff-inspector.html): Zero-upload API diff disclosure & bundled DevPulse OpenAPI Guardian Pro support (Chrome / Edge / Firefox).
+- [DevPulse VS Code / Cursor / Windsurf Guardian v0.3.0](https://allengoldon.github.io/devpulse-privacy-pages/vscode-guardian.html): Zero-telemetry, zero-dependency IDE Guardian privacy, 2027 AI Agent & MCP Security Audit & SARIF 2.1.0 Pro support.
 
 ## Live Extensions, Free Sandboxes & Official Gumroad Pro Checkout
 - [Local CSV & Invoice Instant Auditor (Chrome Web Store)](https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff) · [Pro ($29 / $79)](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro)
